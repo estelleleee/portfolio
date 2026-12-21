@@ -22,15 +22,3 @@ A playful personal portfolio for Estelle Lee: psychology, film making, and websi
 | `project.js` | Project page tabs, scroll spy, and footer year |
 | `assets/` | Images: face, eyes, matcha logo, KV comM wordmark |
 | `favicon.png` | Browser tab icon |
-
-## Open it locally
-
-You need only a local web server. There is no install or build step.
-
-```sh
-python3 -m http.server 3000 --bind 0.0.0.0
-```
-
-Then open <http://localhost:3000/> in a browser.
-
-You can also open `index.html` directly in a browser, but the local server is closer to the live site.
