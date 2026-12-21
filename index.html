@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>estelle lee</title>
+  <link rel="canonical" href="https://estellelee.com/" />
+  <meta name="description" content="estelle lee: psychology, film making, and website design" />
+  <meta name="theme-color" content="#d9e6fb" />
+
+  <link rel="icon" type="image/png" href="favicon.png?v=2" />
+  <link rel="apple-touch-icon" href="favicon.png?v=2" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css?v=19" />
+</head>
+<body>
+
+  <div class="frame">
+
+    <header class="topbar">
+      <div class="nav-pill">
+        <a class="logo" href="#top" data-home aria-label="estelle lee, back to home"><img class="logo-matcha" src="assets/matcha-logo.png" alt="" draggable="false" /></a>
+        <nav class="nav" aria-label="Sections">
+          <span class="nav-thumb" id="navThumb" aria-hidden="true"></span>
+          <a href="#top" data-home data-tab="home" class="is-active" aria-current="page"><span>1</span> Home</a>
+          <button type="button" data-open="projects" data-tab="projects"><span>2</span> Projects</button>
+          <button type="button" data-open="contact" data-tab="contact"><span>3</span> Contact</button>
+        </nav>
+      </div>
+
+      <div class="pills">
+        <span class="pill pill--status"><span class="dot" aria-hidden="true"></span>Open to new projects</span>
+      </div>
+    </header>
+
+    <div class="stage">
+      <div class="tile-layer is-pre" aria-label="Projects">
+        <a class="tile tile--book" href="book.html">
+          <span class="tile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 6.4C10.6 5.1 8.6 4.5 6.2 4.5H3.5v12.8h3.1c2.2 0 4 .5 5.4 1.7 1.4-1.2 3.2-1.7 5.4-1.7h3.1V4.5h-2.7c-2.4 0-4.4.6-5.8 1.9Z" />
+              <path d="M12 6.4v12.6" />
+            </svg>
+          </span>
+          <span class="tile-label">book</span>
+        </a>
+
+        <a class="tile tile--think" href="insta.html">
+          <span class="tile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+              <circle cx="12" cy="12" r="4.1" />
+              <circle cx="17.2" cy="6.8" r="1" fill="#fff" stroke="none" />
+            </svg>
+          </span>
+          <span class="tile-label">insta</span>
+        </a>
+
+        <a class="tile tile--kv" href="kvcomm.html">
+          <span class="tile-icon" aria-hidden="true">
+            <img class="tile-logo" src="assets/kvcomm-wordmark.png?v=2" alt="" draggable="false" />
+          </span>
+          <span class="tile-label">KV comM</span>
+        </a>
+
+        <button class="tile tile--data" type="button" data-open="data">
+          <span class="tile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="#fff">
+              <rect x="3" y="13" width="4" height="8" rx="1.4" />
+              <rect x="10" y="9" width="4" height="12" rx="1.4" />
+              <rect x="17" y="4" width="4" height="17" rx="1.4" />
+            </svg>
+          </span>
+          <span class="tile-label">behavioral data lab</span>
+        </button>
+      </div>
+
+      <section class="hero" id="top" aria-label="Introduction">
+        <div class="avatar-wrap">
+          <div class="bubble-slot">
+            <div class="bubble" id="bubble">welcome!</div>
+          </div>
+          <button class="avatar-btn" id="avatarBtn" type="button" data-open="about" aria-label="About Estelle" data-doll>
+            <span class="doll-follow" aria-hidden="true">
+              <span class="doll-rig">
+                <img class="face face--base" src="assets/face-eyes-blank.png" alt="" draggable="false" />
+                <span class="eye-clip eye-clip--left"><img class="eye-iris eye-iris--left" src="assets/eye-iris-left.png" alt="" draggable="false" /></span>
+                <span class="eye-clip eye-clip--right"><img class="eye-iris eye-iris--right" src="assets/eye-iris-right.png" alt="" draggable="false" /></span>
+              </span>
+            </span>
+          </button>
+        </div>
+        <p class="intro">Hi, my name is Estelle. I am a student exploring psychology, film, and web design.</p>
+      </section>
+
+      <section class="contact-view" id="contactView" aria-label="Contact">
+        <div class="contact-head">
+          <h2>Get in touch with me!</h2>
+          <p>I'm open to new projects.</p>
+        </div>
+
+        <div class="imessage" id="contactChat">
+          <div class="imessage-head">
+            <button class="contact-back" type="button" aria-label="Back to contacts" aria-expanded="false" aria-controls="contactList">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5.5-6.5 6.5 6.5 6.5" /></svg>
+            </button>
+            <img class="imessage-avatar" src="assets/face-smile.png" alt="" draggable="false" />
+            <span class="imessage-name">Estelle <span class="imessage-chevron" aria-hidden="true">&rsaquo;</span></span>
+          </div>
+
+          <div class="imessage-body">
+            <p class="imessage-time" id="imessageTime">Today at 8:32 PM</p>
+            <div class="imessage-bubbles">
+              <p class="bubble-note">Hi there!</p>
+              <p class="bubble-note bubble-note--tail">Go back if you want to contact me.</p>
+            </div>
+          </div>
+
+          <div class="imessage-input" aria-hidden="true">
+            <span class="imessage-plus">+</span>
+            <span class="imessage-field">
+              iMessage
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5.5 11a6.5 6.5 0 0 0 13 0" /><path d="M12 17.5V21" /><path d="M9 21h6" /></svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="contact-list" id="contactList" hidden>
+          <div class="messages-head">
+            <div class="messages-top">
+              <button class="contact-back" type="button" aria-label="Back to message" aria-expanded="true" aria-controls="contactChat">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5.5-6.5 6.5 6.5 6.5" /></svg>
+              </button>
+              <span class="messages-filter" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16" /><path d="M7 7v0" /><path d="M4 12h12" /><path d="M19 12v0" /><path d="M4 17h9" /><path d="M16 17v0" /></svg>
+              </span>
+            </div>
+            <h3 class="messages-title">Messages</h3>
+          </div>
+
+          <div class="messages-rows">
+            <a class="contact-row is-unread" href="https://www.linkedin.com/in/estelle-lee-b38ba8378/" target="_blank" rel="noopener">
+              <span class="contact-dot" aria-hidden="true"></span>
+              <span class="contact-avatar contact-avatar--linkedin" aria-hidden="true">in</span>
+              <span class="contact-row-text">
+                <span class="contact-row-name">LinkedIn</span>
+                <span class="contact-row-sub">Let's connect!</span>
+              </span>
+              <span class="contact-row-meta">
+                <span class="contact-row-time">9:41 AM</span>
+                <span class="contact-row-arrow" aria-hidden="true">&rsaquo;</span>
+              </span>
+            </a>
+            <a class="contact-row is-unread" href="https://instagram.com/thinkwithlee" target="_blank" rel="noopener">
+              <span class="contact-dot" aria-hidden="true"></span>
+              <span class="contact-avatar contact-avatar--insta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5" /><circle cx="12" cy="12" r="4.1" /><circle cx="17.2" cy="6.8" r="1" fill="#fff" stroke="none" /></svg>
+              </span>
+              <span class="contact-row-text">
+                <span class="contact-row-name">Insta</span>
+                <span class="contact-row-sub">I post psychology shorts!</span>
+              </span>
+              <span class="contact-row-meta">
+                <span class="contact-row-time">9:30 AM</span>
+                <span class="contact-row-arrow" aria-hidden="true">&rsaquo;</span>
+              </span>
+            </a>
+            <a class="contact-row" href="https://github.com/estelleleee" target="_blank" rel="noopener">
+              <span class="contact-dot" aria-hidden="true"></span>
+              <span class="contact-avatar contact-avatar--github" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8.5 8.5-4 3.5 4 3.5" /><path d="m15.5 8.5 4 3.5-4 3.5" /><path d="m13.5 6.5-3 11" /></svg>
+              </span>
+              <span class="contact-row-text">
+                <span class="contact-row-name">GitHub</span>
+                <span class="contact-row-sub">See what I'm building!</span>
+              </span>
+              <span class="contact-row-meta">
+                <span class="contact-row-time">Yesterday</span>
+                <span class="contact-row-arrow" aria-hidden="true">&rsaquo;</span>
+              </span>
+            </a>
+            <a class="contact-row" href="mailto:estelle1128.lee@gmail.com">
+              <span class="contact-dot" aria-hidden="true"></span>
+              <span class="contact-avatar contact-avatar--email" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="3" /><path d="m4.5 7.5 7.5 5.5 7.5-5.5" /></svg>
+              </span>
+              <span class="contact-row-text">
+                <span class="contact-row-name">Email</span>
+                <span class="contact-row-sub">Send me a message!</span>
+              </span>
+              <span class="contact-row-meta">
+                <span class="contact-row-time">Monday</span>
+                <span class="contact-row-arrow" aria-hidden="true">&rsaquo;</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="messages-footer" aria-hidden="true">
+            <span class="messages-search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4 4" /></svg>
+              Search
+              <svg class="messages-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5.5 11a6.5 6.5 0 0 0 13 0" /><path d="M12 17.5V21" /><path d="M9 21h6" /></svg>
+            </span>
+            <span class="messages-compose">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5.5" /><path d="m16.8 4.2 3 3L11.4 15.6l-3.9.9.9-3.9 8.4-8.4Z" /></svg>
+            </span>
+          </div>
+        </div>
+      </section>
+      </section>
+
+      <section class="notes-view" id="notesView" aria-label="Notes">
+        <article class="note-card note-card--1">
+          <p class="note-card-meta">note 01 · on attention</p>
+          <p class="note-card-text">i spend more attention on short-form videos than long ones. so instead of fighting it, i started making my own.</p>
+        </article>
+        <article class="note-card note-card--2">
+          <p class="note-card-meta">note 02 · on memory</p>
+          <p class="note-card-text">we remember what we feel and forget what we scroll. that is the reason no one told me exists.</p>
+        </article>
+        <article class="note-card note-card--3">
+          <p class="note-card-meta">note 03 · on learning</p>
+          <p class="note-card-text">studying more hours helps, but only if you actually study. the data said so.</p>
+        </article>
+        <article class="note-card note-card--4">
+          <p class="note-card-meta">note 04 · on making</p>
+          <p class="note-card-text">if i want to learn something, i make a thing about it. that is how the book, the videos, and this site started.</p>
+        </article>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <p class="copyright">Copyright &copy; <span id="year">2026</span> by Estelle Lee.</p>
+      <nav class="socials" aria-label="Links">
+        <a href="https://github.com/estelleleee" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/estelle-lee-b38ba8378/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://instagram.com/thinkwithlee" target="_blank" rel="noopener">Insta</a>
+        <a href="mailto:estelle1128.lee@gmail.com">Email</a>
+      </nav>
+    </footer>
+
+    <aside class="panel" id="panel" role="dialog" aria-modal="false" aria-labelledby="panelTitle" aria-hidden="true">
+      <button class="panel-close" id="panelClose" type="button" aria-label="Close">&times;</button>
+      <p class="panel-kicker" id="panelKicker"></p>
+      <h2 class="panel-title" id="panelTitle"></h2>
+      <p class="panel-tag" id="panelTag"></p>
+      <div class="panel-body" id="panelBody"></div>
+      <a class="panel-link" id="panelLink" href="#"></a>
+    </aside>
+  </div>
+
+  <script src="doll.js?v=1"></script>
+  <script src="script.js?v=8"></script>
+</body>
+</html>
